@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Login version EQUIPO
+=======
+Login básico
+>>>>>>> feature-login
